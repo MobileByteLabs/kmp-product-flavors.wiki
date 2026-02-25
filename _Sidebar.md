@@ -13,6 +13,9 @@
 - [BuildConfig](BuildConfig)
 - [IDE Integration](IDE-Integration)
 
+### Advanced
+- [Convention Plugin Integration](Convention-Plugin-Integration)
+
 ### Migration
 - [From Android](Migration-from-Android)
 

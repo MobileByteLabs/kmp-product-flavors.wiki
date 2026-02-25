@@ -10,6 +10,7 @@ Welcome to the KMP Product Flavors plugin documentation!
 - [Source Sets](Source-Sets) - How source sets are organized
 - [BuildConfig Generation](BuildConfig) - Compile-time constants
 - [IDE Integration](IDE-Integration) - Run configurations and IDE support
+- [Convention Plugin Integration](Convention-Plugin-Integration) - Multi-module projects
 - [Migration from Android](Migration-from-Android) - Coming from Android Gradle Plugin
 
 ## What is KMP Product Flavors?

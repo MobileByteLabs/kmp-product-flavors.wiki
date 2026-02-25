@@ -16,7 +16,7 @@ This guide will help you set up KMP Product Flavors in your Kotlin Multiplatform
 // build.gradle.kts
 plugins {
     kotlin("multiplatform") version "2.1.0"
-    id("io.github.mobilebytelabs.kmp-product-flavors") version "1.0.0-alpha01"
+    id("io.github.mobilebytelabs.kmp-product-flavors") version "1.0.1"
 }
 ```
 
@@ -34,7 +34,7 @@ pluginManagement {
 // build.gradle.kts
 plugins {
     kotlin("multiplatform") version "2.1.0"
-    id("io.github.mobilebytelabs.kmp-product-flavors") version "1.0.0-alpha01"
+    id("io.github.mobilebytelabs.kmp-product-flavors") version "1.0.1"
 }
 ```
 
@@ -163,3 +163,4 @@ fun getConfig(): String {
 - [Configuration Guide](Configuration) - Full DSL reference
 - [Build Variants](Build-Variants) - Understanding the 2^n variant matrix
 - [IDE Integration](IDE-Integration) - Set up run configurations
+- [Convention Plugin Integration](Convention-Plugin-Integration) - For multi-module projects
