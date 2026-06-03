@@ -85,6 +85,8 @@ These ship transparently; nothing to opt into.
 
 ## See also
 
+- [`adoption/v2.7/consumer.md`](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/consumer) — **AI-executable end-to-end adoption gate** (10 sections, every step has a `✅ Verify` block). New in v2.7.
+- [`adoption/README.md`](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/adoption-README) — the adoption-doc pattern explainer (one mirrored pair per minor release).
 - [`MIGRATION_v2.5_TO_v2.6.md`](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/MIGRATION_v2.5_TO_v2.6) — predecessor cookbook (also opens "You do not need to migrate.")
 - [`AGP_9_MIGRATION_NOTES.md`](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/AGP_9_MIGRATION_NOTES) — consumer-side AGP 9 migration (independent of bumping this plugin)
 - [`COMPATIBILITY_MATRIX.md`](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/COMPATIBILITY_MATRIX) — version floor + Built-against table
