@@ -129,7 +129,6 @@ BuildKonfig.VARIANT_NAME  // "freeDebug" / "paidRelease" / etc.
 | Strip dep from one variant only | [`VARIANT_DEPENDENCY_EXCLUDES.md`](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/VARIANT_DEPENDENCY_EXCLUDES) — `variants.matching { … }.configureEach { dependencies { exclude(...) } }`. |
 | Run per-target Detekt | [`MATRIX_MODE.md` "detektPerVariant"](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/MATRIX_MODE). |
 | Switch variants without restart | [`COMPOSE_HOT_RELOAD.md`](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/COMPOSE_HOT_RELOAD) + `./gradlew switchVariantAndReload --to=<variant>`. |
-| Migrate from v1.x DSL | [`MIGRATION_v1_to_v2.md`](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/MIGRATION_v1_to_v2). |
 
 ---
 
