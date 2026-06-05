@@ -13,6 +13,7 @@
 - [Kmp Project Template Integration](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/KMP_PROJECT_TEMPLATE_INTEGRATION)
 - [Learnings](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/LEARNINGS)
 - [Matrix Mode](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/MATRIX_MODE)
+- [Migration V2.7 To V2.8](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/MIGRATION_v2.7_TO_v2.8)
 - [Multi Dim Guide](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/MULTI_DIM_GUIDE)
 - [Network Config](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/NETWORK_CONFIG)
 - [Product Flavors](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/PRODUCT_FLAVORS)
