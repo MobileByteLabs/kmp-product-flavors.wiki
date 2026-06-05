@@ -4,6 +4,7 @@
 - [Build Variants](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/BUILD_VARIANTS)
 - [Compose Hot Reload](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/COMPOSE_HOT_RELOAD)
 - [Conditional Targets](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/CONDITIONAL_TARGETS)
+- [Consumer Guide](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/CONSUMER_GUIDE)
 - [Coverage Deep Dive](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/COVERAGE_DEEP_DIVE)
 - [Coverage Guide](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/COVERAGE_GUIDE)
 - [Di Integration](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/DI_INTEGRATION)

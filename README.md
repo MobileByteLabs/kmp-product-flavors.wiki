@@ -7,6 +7,7 @@ Curated entry point. Find the right doc per topic instead of crawling the full `
 | Doc | What it covers |
 |---|---|
 | [`QUICKSTART.md`](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/QUICKSTART) | 5-minute onboarding. Plugin declaration → first variant compilation. |
+| [`CONSUMER_GUIDE.md`](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/CONSUMER_GUIDE) | Why the plugin exists, when (and when not) to adopt it, BuildConfig patterns, anti-patterns, and signing DSL narrative. |
 | [`REFERENCE.md`](https://github.com/MobileByteLabs/kmp-product-flavors/wiki/REFERENCE) | Complete `kmpFlavors { }` DSL reference. Every property + DSL method with stability bucket + default + example. |
 
 ## Deep-dive guides
